@@ -2,18 +2,22 @@
 
 **Find what you copied. Paste it where you’re working.**
 
-PastX is a Windows clipboard launcher built around **Win+V**. Search your recent text and images, pick the item you want, and paste it into the app you were using.
+Copied the right thing three clips ago? Open PastX with **Win+V**, search for it, and paste it straight back into the app you were using.
 
-**[Download for Windows](https://github.com/digart11/PastX-Downloads/releases/latest)**
+**[Download PastX for Windows 11 x64](https://github.com/digart11/PastX-Downloads/releases/latest)**
 
 ## Why PastX?
 
-- **Find it faster.** Search by words you remember, even with a small typo. Narrow results by date or image dimensions.
-- **See what you’re pasting.** Preview images at a larger size. Pick a compact or roomy layout and adjust the font, text size, and theme.
-- **Keep history on your PC.** PastX encrypts its stored clipboard history using Windows’ current-user protection. No account, server, or cloud sync is required.
+- **Find a clip without scrolling.** Search for words you remember, even with a small typo. Narrow results by date or image dimensions.
+- **Preview before you paste.** Open a larger image preview to tell similar screenshots apart.
+- **Keep your history local.** PastX encrypts saved clipboard history using Windows’ current-user protection. No account or cloud sync.
 
-![PastX Settings showing Graphite, Obsidian, and Glass themes and controls for text size and layout density](pastx-settings.png)
+## Make it yours
+
+Choose Graphite, Obsidian, or Glass. Adjust the font, text size, and spacing so your history is easy to scan.
+
+<img src="pastx-settings.png" alt="PastX settings showing Graphite, Obsidian, and Glass themes, plus font, text size, and layout controls" width="460">
 
 ## Get started
 
-Download the Windows 11 x64 installer from **Releases**. Press **Win+V** to open PastX, or **Ctrl+Alt+V** as a fallback. If you’re upgrading, exit PastX from the tray before running the installer.
+Run the Windows installer, then press **Win+V**. If that shortcut isn’t available, use **Ctrl+Alt+V**. When upgrading, exit PastX from the tray before running the installer.

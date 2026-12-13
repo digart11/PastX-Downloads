@@ -6,6 +6,8 @@ PastX is a clipboard manager for Windows 11. Copied the right thing three clips 
 
 **[Download PastX for Windows 11 x64](https://github.com/digart11/PastX-Downloads/releases/latest)**
 
+![PastX clipboard history with a mountain thumbnail enlarged beside the popup](https://github.com/user-attachments/assets/9fbaba85-a9fe-4f8f-b28f-5ae834a40db4)
+
 ## Why PastX?
 
 - **Find a clip without scrolling.** Search for words you remember, even with a small typo. Narrow results by date or image dimensions.

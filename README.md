@@ -6,7 +6,11 @@ PastX is a clipboard manager for Windows 11. Copied the right thing three clips 
 
 **[Download PastX for Windows 11 x64](https://github.com/digart11/PastX-Downloads/releases/latest)**
 
-![PastX clipboard history with a mountain thumbnail enlarged beside the popup](https://github.com/user-attachments/assets/9fbaba85-a9fe-4f8f-b28f-5ae834a40db4)
+[![PastX shows a large preview of Mount Elbert beside the clipboard history](https://github.com/user-attachments/assets/77f4712e-6b1f-41c8-ab8f-fe5af4fe930d)](https://github.com/user-attachments/assets/77f4712e-6b1f-41c8-ab8f-fe5af4fe930d)
+
+[Open full-size screenshot](https://github.com/user-attachments/assets/77f4712e-6b1f-41c8-ab8f-fe5af4fe930d)
+
+<sub>Preview photo: [Mount Elbert and horses](https://commons.wikimedia.org/wiki/File:Mount_Elbert_and_horses.jpg) by David Herrera ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), resized in the preview). Sample clips from Wikipedia’s [Mountain](https://en.wikipedia.org/wiki/Mountain) and [Rocky Mountains](https://en.wikipedia.org/wiki/Rocky_Mountains) articles ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), excerpted).</sub>
 
 ## Why PastX?
 

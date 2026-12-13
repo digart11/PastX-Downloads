@@ -2,14 +2,14 @@
 
 **Find what you copied. Paste it where you’re working.**
 
-Copied the right thing three clips ago? Open PastX with **Win+V**, search for it, and paste it straight back into the app you were using.
+PastX is a clipboard manager for Windows 11. Copied the right thing three clips ago? Press **Win+V**, find it, and paste it straight back into the app you were using.
 
 **[Download PastX for Windows 11 x64](https://github.com/digart11/PastX-Downloads/releases/latest)**
 
 ## Why PastX?
 
 - **Find a clip without scrolling.** Search for words you remember, even with a small typo. Narrow results by date or image dimensions.
-- **Preview before you paste.** Open a larger image preview to tell similar screenshots apart.
+- **See the image before you paste.** Hover over an image in your clipboard history to see it larger and tell similar screenshots apart.
 - **Keep your history local.** PastX encrypts saved clipboard history using Windows’ current-user protection. No account or cloud sync.
 
 ## Make it yours

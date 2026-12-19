@@ -18,6 +18,13 @@ PastX is a clipboard manager for Windows 11. Copied the right thing three clips 
 - **See the image before you paste.** Hover over an image in your clipboard history to see it larger and tell similar screenshots apart.
 - **Keep your history local.** PastX encrypts saved clipboard history using Windows’ current-user protection. No account or cloud sync.
 
+## What's new in 0.6.2
+
+- **Show only images.** Click **Images** beside Search to hide text clips. You can still search within the filtered list.
+- **Paste images into more Windows apps.** PastX keeps the original image and provides a standard Windows bitmap for apps that prefer it.
+- **Preview without blocking the list.** Larger hover previews stay beside the history when there’s room; on narrow screens, the thumbnail stays in the row.
+- **Settings and quiet startup.** Settings is accessible from the gear or tray. When PastX starts with Windows, it stays in the tray without opening history.
+
 ## Make it yours
 
 Choose Graphite, Obsidian, or Glass. Adjust the font, text size, and spacing so your history is easy to scan.
